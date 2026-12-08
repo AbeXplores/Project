@@ -200,7 +200,7 @@
                 <!-- Available Events Grid Column -->
                 <td class="grid-column" rowspan="2">
                     <asp:Panel ID="pnlEvents" runat="server" GroupingText="Available Events" Height="480px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gdvDisplay" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" OnSelectedIndexChanged="gdvDisplay_SelectedIndexChanged" AutoGenerateColumns="False">
+                        <asp:GridView ID="gdvDisplay" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" OnSelectedIndexChanged="gdvDisplay_SelectedIndexChanged" AutoGenerateColumns="False" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

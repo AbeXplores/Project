@@ -166,7 +166,7 @@
                 </td>
                 <td class="auto-style15" style="vertical-align: top;">
                     <asp:Panel ID="pnlTourist" runat="server" GroupingText="Tourists" Height="305px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gvTourists" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%">
+                        <asp:GridView ID="gvTourists" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
@@ -182,7 +182,7 @@
                     </asp:Panel>
                     <br />
                     <asp:Panel ID="pnlEvents" runat="server" GroupingText="Events" Height="413px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gvEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None">
+                        <asp:GridView ID="gvEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

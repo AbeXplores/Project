@@ -146,7 +146,7 @@
                     <asp:Label ID="lblEventsHeading" runat="server" Font-Bold="True" Font-Size="X-Large">Current Events</asp:Label>
                     <br /><br />
                     <asp:Panel ID="pnlGridView" runat="server" ScrollBars="Both" Wrap="False" GroupingText="Current Events" Height="360px" Width="94%">
-                        <asp:GridView ID="gvEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None">
+                        <asp:GridView ID="gvEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

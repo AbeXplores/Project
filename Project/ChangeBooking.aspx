@@ -197,7 +197,7 @@
                 <!-- Right GridViews Column -->
                 <td class="grid-column">
                     <asp:Panel ID="pnlBookings" runat="server" GroupingText="All Bookings" Height="280px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gvTouristBookings" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%">
+                        <asp:GridView ID="gvTouristBookings" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
@@ -213,7 +213,7 @@
                     </asp:Panel>
                     <br />
                     <asp:Panel ID="pnlEvents" runat="server" GroupingText="All Events" Height="280px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gvEvents" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%">
+                        <asp:GridView ID="gvEvents" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

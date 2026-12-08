@@ -129,23 +129,25 @@
                             <tr>
                                 <td>
                                     <asp:Button ID="btnAvailableEvents" runat="server" BackColor="#669999" Font-Bold="True" ForeColor="White" Height="34px" OnClick="btnAvailableEvents_Click" Text="Available Events" Width="180px" />
-                                    &nbsp;&nbsp;&nbsp;&nbsp;
+                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+                                </td>
+                                <td>
                                     <asp:Button ID="btnNewBooking0" runat="server" BackColor="#006600" BorderColor="#003300" BorderStyle="Groove" Font-Bold="True" ForeColor="White" Height="34px" OnClick="btnNewBooking_Click" Text="+ New Booking" Width="165px" />
                                     &nbsp;&nbsp;
                                     <asp:Button ID="btnUpdate0" runat="server" BackColor="#0099CC" BorderColor="#0099CC" BorderStyle="Groove" Font-Bold="True" ForeColor="White" Height="34px" OnClick="btnUpdate_Click" Text="Update Booking" Width="165px" />
-                                    &nbsp;&nbsp;
+                                    &nbsp;&nbsp;&nbsp;
                                     <asp:Button ID="btnCancelBooking0" runat="server" BackColor="#FF3300" BorderColor="Red" BorderStyle="Groove" Font-Bold="True" ForeColor="White" Height="34px" OnClick="btnCancelBooking_Click" Text="Cancel Booking" Width="165px" />
                                 </td>
                             </tr>
                             <tr>
-                                <td>
+                                <td colspan="2">
                                     <asp:Label ID="lblUpcomingEvents" runat="server" Font-Bold="True" Font-Size="Large" Text="Booked Events:"></asp:Label>
                                 </td>
                             </tr>
                             <tr>
-                                <td>
+                                <td colspan="2">
                                     <asp:Panel ID="pnlBookingsGrid" runat="server" ScrollBars="Both" Height="293px" Width="100%">
-                                        <asp:GridView ID="gdvDisplayEvents" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None">
+                                        <asp:GridView ID="gdvDisplayEvents" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                                             <EditRowStyle BackColor="#999999" />
                                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

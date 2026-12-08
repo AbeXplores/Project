@@ -103,7 +103,7 @@
                 </td>
                 <td class="auto-style9" rowspan="3">
                     <asp:Panel ID="Panel2" runat="server" Height="455px" Width="100%" GroupingText="Available &amp; Upcoming Events" ScrollBars="Both">
-                        <asp:GridView ID="gdvDisplayEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" OnSelectedIndexChanged="gdvDisplayEvents_SelectedIndexChanged" AutoGenerateColumns="False">
+                        <asp:GridView ID="gdvDisplayEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" OnSelectedIndexChanged="gdvDisplayEvents_SelectedIndexChanged" AutoGenerateColumns="False" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

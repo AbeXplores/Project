@@ -203,7 +203,7 @@
             <tr>
                 <td class="grid-section" colspan="2">
                     <asp:Panel ID="Panel2" runat="server" GroupingText="Event Types" ScrollBars="Both" Height="260px" Width="100%">
-                        <asp:GridView ID="gvEventTypes" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%" OnSelectedIndexChanged="gvEventTypes_SelectedIndexChanged">
+                        <asp:GridView ID="gvEventTypes" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%" OnSelectedIndexChanged="gvEventTypes_SelectedIndexChanged" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

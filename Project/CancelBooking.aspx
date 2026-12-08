@@ -147,7 +147,7 @@
                 <!-- Booked Events Grid Column -->
                 <td class="grid-column">
                     <asp:Panel ID="pnlEvents" runat="server" GroupingText="Booked Events" Height="336px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gdvDisplayEvents" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None">
+                        <asp:GridView ID="gdvDisplayEvents" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

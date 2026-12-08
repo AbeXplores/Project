@@ -217,7 +217,7 @@
                         <tr>
                             <td style="padding-bottom: 12px;">
                                 <asp:Panel ID="pnlEvents" runat="server" GroupingText="Booked Events" Height="235px" ScrollBars="Both" Width="100%">
-                                    <asp:GridView ID="gdvDisplayBookings" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None">
+                                    <asp:GridView ID="gdvDisplayBookings" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                                         <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                                         <EditRowStyle BackColor="#999999" />
                                         <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
@@ -246,7 +246,7 @@
                         <tr>
                             <td>
                                 <asp:Panel ID="Panel3" runat="server" GroupingText="Available Events:" Height="225px" ScrollBars="Both" Width="100%">
-                                    <asp:GridView ID="gdvDisplayEvents0" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None">
+                                    <asp:GridView ID="gdvDisplayEvents0" runat="server" Width="100%" AutoGenerateColumns="False" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                                         <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                                         <EditRowStyle BackColor="#999999" />
                                         <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

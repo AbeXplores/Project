@@ -107,7 +107,7 @@
                 <!-- Events for Today Grid Column -->
                 <td class="grid-column">
                     <asp:Panel ID="pnlGridView" runat="server" GroupingText="Events for today" Height="480px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="GridView1" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None">
+                        <asp:GridView ID="GridView1" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

@@ -212,7 +212,7 @@
                         <table style="width: 100%; border-collapse: collapse;">
                             <tr>
                                 <td class="result-grid-col">
-                                    <asp:GridView ID="gvReport" runat="server" Width="100%" AutoGenerateColumns="True" CellPadding="4" ForeColor="#333333" GridLines="None">
+                                    <asp:GridView ID="gvReport" runat="server" Width="100%" AutoGenerateColumns="True" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                                         <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                                         <EditRowStyle BackColor="#999999" />
                                         <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

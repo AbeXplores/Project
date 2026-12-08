@@ -119,7 +119,7 @@
                     <asp:Label ID="lblTourists" runat="server" Font-Bold="True" Font-Size="15pt" Text="Current Tourists:"></asp:Label>
                     <br /><br />
                     <asp:Panel ID="pnlTourists" runat="server" GroupingText="Current Tourists" Height="420px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gvTourists" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None">
+                        <asp:GridView ID="gvTourists" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />

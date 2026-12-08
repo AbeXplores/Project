@@ -180,7 +180,7 @@
             <tr>
                 <td class="grid-section" colspan="2">
                     <asp:Panel ID="pnlDisplay" runat="server" GroupingText="All Current Events" Height="300px" ScrollBars="Both" Width="100%">
-                        <asp:GridView ID="gvEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None">
+                        <asp:GridView ID="gvEvents" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" style="text-align: center">
                             <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
                             <EditRowStyle BackColor="#999999" />
                             <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
