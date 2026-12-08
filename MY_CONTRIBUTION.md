@@ -5,7 +5,7 @@
 **Institution:** North West University - Potchefstroom campus
 **Team Size:** 6 members
 **My Role:** User Interface, Backend Developer & Database Schema Designer
-**Duration:** 14 July 2026 - 10 September 2026
+**Duration:** 10 February 2026 - 10 September 2026
 **Original Repo:** - https://github.com/CMPG223-Group-6/Project
 **My Fork:** https://github.com/AbeXplores/Project
 **Tech Stack:** ASP.NET Web Forms, C#, SQL Server, Visual Studio
@@ -68,12 +68,28 @@ Tourist dashboard.
 
 ---
 
-## 6. Verifiable Evidence
-  **My commits:** - https://github.com/CMPG223-Group-6/Project/commits?author=AbeXplores
+### 6. My Contributions on the forked repo
+   ### 1. Frontend Redesign & Code Cleanup
+   * Redesigned the web forms to improve visual hierarchy, responsiveness, and overall user experience.
+   * Refactored and cleaned up underlying markup and styling without altering the original project content or core business logic.
+   
+   ### 2. Azure Database Integration
+   * Provisioned and configured a cloud database on **Microsoft Azure**.
+   * Updated and tested database connections across every web form to ensure reliable data retrieval and submission in a cloud environment.
+   
+   ### 3. Cloud Hosting & Deployment
+   * Deployed the web application to **Azure App Service**, making the project accessible online as a live, working product.
+   * Verified end-to-end functionality between the hosted web forms and the Azure database.
 
 ---
 
-## 7. Challenges & What I Learned
+## 7. Verifiable Evidence
+  **My commits:** - https://github.com/CMPG223-Group-6/Project/commits?author=AbeXplores
+  **Live Demo:**  - https://zooinformationsystem-bae0crencwcwg5ew.spaincentral-01.azurewebsites.net
+
+---
+
+## 8. Challenges & What I Learned
   ## Handling booking conflicts and data integrity
   - preventing double-bookings or invalid date ranges required enforcing constraints at the database level
     rather than relying only on front-end validation.
