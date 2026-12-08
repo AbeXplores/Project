@@ -4,210 +4,183 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title></title>
+    <title>Your Booking Confirmation</title>
     <style type="text/css">
+        /* Make html, body, and form fill 100% viewport width and height */
+        html, body, form {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        /* Main layout table set to 100% width and height */
+        .main-table {
+            width: 100% !important;
+            height: 100% !important;
+            border-collapse: collapse;
+        }
 
-        .auto-style4 {
-            width: 195px;
-            height: 71px;
+        .brand-cell {
+            width: 260px;
+            border-style: inset;
+            border-color: #006600;
+            background-color: #006600;
+            padding: 12px 15px;
+            vertical-align: middle;
         }
-        .auto-style5 {
-            height: 71px;
-        text-align: left;
-    }
-        .auto-style2 {
-            width: 195px;
-            height: 157px;
+
+        .header-cell {
+            border-style: double;
+            background-color: #FFFFFF;
+            padding: 15px 25px;
+            vertical-align: middle;
         }
-        .auto-style3 {
-            height: 157px;
+
+        .sidebar-cell {
+            width: 260px;
+            border-style: inset;
+            border-color: #006600;
+            background-color: #006600;
+            padding: 15px;
+            vertical-align: top;
         }
-        .auto-style6 {
-            width: 195px;
-            height: 91px;
+
+        .sidebar-footer {
+            width: 260px;
+            border-style: inset;
+            border-color: #006600;
+            background-color: #006600;
+            padding: 12px 15px;
+            vertical-align: middle;
         }
-        .auto-style7 {
-            height: 91px;
+
+        .content-cell {
+            vertical-align: top;
+            padding: 20px 25px;
         }
-        .auto-style1 {
-            width: 195px;
-            height: 40px;
+
+        .confirmation-card {
+            max-width: 620px;
+            width: 100%;
+            background-color: #FFFFFF;
+            padding: 16px 20px;
+            box-sizing: border-box;
         }
-        .auto-style8 {
-            height: 40px;
-        }
-        .auto-style9 {
-            width: 336px;
-        }
-        .auto-style10 {
-            width: 336px;
+
+        .detail-label {
+            font-weight: bold;
+            width: 190px;
+            padding: 9px 12px 9px 0;
             text-align: right;
+            vertical-align: middle;
         }
-        .auto-style11 {
-            width: 382px;
-        }
-        .auto-style12 {
-            width: 336px;
-            text-align: right;
-            height: 58px;
-        }
-        .auto-style13 {
-            width: 382px;
-            height: 58px;
-        }
-        .auto-style14 {
-            height: 58px;
+
+        .detail-value {
+            padding: 9px 0 9px 12px;
+            text-align: left;
+            vertical-align: middle;
         }
     </style>
 </head>
 <body>
     <form id="form1" runat="server">
-        <div>
-            <table style="width: 100%; height: 507px;">
-                <tr>
-                    <td class="auto-style4" style="border-style: inset; border-color: #006600; background-color: #006600">&nbsp;<br />
-                        <asp:Label ID="lblZooInfo" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White" Text="ZooInfoSys"></asp:Label>
-                        &nbsp;&nbsp;&nbsp;
-                        <asp:Image ID="Image2" runat="server" ImageUrl="~/Images/Screenshot 2026-08-10 122157.png" />
-                        <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <asp:Label ID="lblZooInfo0" runat="server" Font-Size="Small" ForeColor="#999999" Text="Operations"></asp:Label>
-                    </td>
-                    <td class="auto-style5" colspan="2" style="border-style: double">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                        <asp:Label ID="lblInfo" runat="server" Font-Bold="True" Font-Size="Large" Text="Your Booking Confirmation"></asp:Label>
-                        <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                        <asp:Label ID="lblNameDisplay0" runat="server" Font-Size="Small" ForeColor="#999999"></asp:Label>
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-                </tr>
-                <tr>
-                    <td class="auto-style2" style="border-style: inset; border-color: #006600; background-color: #006600">
-                        <br />
-                        <br />
-                    </td>
-                    <td class="auto-style3">
-                        <asp:Panel ID="Panel2" runat="server" Height="417px" style="margin-left: 0px">
-                            <table style="width: 100%; height: 363px;">
+        <table class="main-table">
+            <!-- Header Row -->
+            <tr>
+                <td class="brand-cell">
+                    <asp:Label ID="lblZooInfo" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White" Text="ZooInfoSys"></asp:Label>
+                    &nbsp;&nbsp;
+                    <asp:Image ID="Image2" runat="server" ImageUrl="~/Images/Screenshot 2026-08-10 122157.png" Style="max-height: 45px; width: auto; vertical-align: middle;" />
+                    <br />
+                    <asp:Label ID="lblZooInfo0" runat="server" Font-Size="Small" ForeColor="#CCCCCC" Text="Operations"></asp:Label>
+                </td>
+                <td class="header-cell">
+                    <asp:Label ID="lblInfo" runat="server" Font-Bold="True" Font-Size="28pt" Text="Your Booking Confirmation"></asp:Label>
+                    &nbsp;&nbsp;&nbsp;&nbsp;
+                    <asp:Label ID="lblNameDisplay0" runat="server" Font-Size="Medium" ForeColor="#666666"></asp:Label>
+                </td>
+            </tr>
+
+            <!-- Main Content Row -->
+            <tr>
+                <!-- Left Sidebar -->
+                <td class="sidebar-cell">
+                </td>
+
+                <!-- Booking Confirmation Panel -->
+                <td class="content-cell">
+                    <div class="confirmation-card">
+                        <asp:Panel ID="Panel2" runat="server" GroupingText="Booking Confirmation" Width="100%">
+                            <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
                                 <tr>
-                                    <td class="auto-style9">&nbsp;&nbsp;&nbsp; &nbsp;<br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                                        <br />
+                                    <td class="detail-label">
+                                        <asp:Label ID="lblEventName0" runat="server">Event Name:</asp:Label>
                                     </td>
-                                    <td class="auto-style11">&nbsp;</td>
-                                    <td>&nbsp;</td>
-                                </tr>
-                                <tr>
-                                    <td class="auto-style10">
-                                        <asp:Label ID="lblEventName0" runat="server">EventName: </asp:Label>
-                                    </td>
-                                    <td class="auto-style11">&nbsp;&nbsp;&nbsp;
+                                    <td class="detail-value">
                                         <asp:Label ID="lblEventNameDisplay" runat="server"></asp:Label>
                                     </td>
-                                    <td>&nbsp;</td>
                                 </tr>
                                 <tr>
-                                    <td class="auto-style12">&nbsp;&nbsp;&nbsp;&nbsp;
-                                        <br />
+                                    <td class="detail-label">
                                         <asp:Label ID="lblDate0" runat="server">Date Of Arrival:</asp:Label>
                                     </td>
-                                    <td class="auto-style13">
-                                        <br />
-                                        &nbsp;&nbsp;
+                                    <td class="detail-value">
                                         <asp:Label ID="lblDateDisplay" runat="server"></asp:Label>
                                     </td>
-                                    <td class="auto-style14"></td>
                                 </tr>
                                 <tr>
-                                    <td class="auto-style10">
-                                        <br />
+                                    <td class="detail-label">
                                         <asp:Label ID="lblEventPrice" runat="server">Price Per Ticket:</asp:Label>
                                     </td>
-                                    <td class="auto-style11">
-                                        <br />
-                                        &nbsp;&nbsp;
+                                    <td class="detail-value">
                                         <asp:Label ID="lblEventP" runat="server"></asp:Label>
                                     </td>
-                                    <td>&nbsp;</td>
                                 </tr>
                                 <tr>
-                                    <td class="auto-style10">
-                                        <br />
+                                    <td class="detail-label">
                                         <asp:Label ID="lblNumTickets" runat="server">Number of Tickets:</asp:Label>
                                     </td>
-                                    <td class="auto-style11">
-                                        <br />
-                                        &nbsp;&nbsp;
+                                    <td class="detail-value">
                                         <asp:Label ID="lblNumTicketsDisplay" runat="server"></asp:Label>
                                     </td>
-                                    <td>&nbsp;</td>
                                 </tr>
                                 <tr>
-                                    <td class="auto-style10">
-                                        <br />
+                                    <td class="detail-label">
                                         <asp:Label ID="lblAmountToPay" runat="server">Amount To Pay:</asp:Label>
-                                        <br />
                                     </td>
-                                    <td class="auto-style11">&nbsp;&nbsp;&nbsp;
-                                        <br />
-                                        &nbsp;&nbsp;&nbsp;
-                                        <asp:Label ID="lblAmountDisplay" runat="server"></asp:Label>
+                                    <td class="detail-value">
+                                        <asp:Label ID="lblAmountDisplay" runat="server" Font-Bold="True" ForeColor="#006600"></asp:Label>
                                     </td>
-                                    <td>&nbsp;</td>
                                 </tr>
                                 <tr>
-                                    <td class="auto-style10">&nbsp;</td>
-                                    <td class="auto-style11">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                                        <br />
-                                        &nbsp;<br /> &nbsp;&nbsp;&nbsp;
-                                        <asp:Button ID="btnLater" runat="server" OnClick="btnDone2_Click" Text="Later" Width="183px" />
-                                    </td>
-                                    <td>
-                                        <br />
-                                        <br />
-                                        &nbsp;
-                                        <asp:Button ID="btnPayNow" runat="server" BackColor="#339933" ForeColor="White" OnClick="btnPayNow_Click" Text="Pay Now" Width="165px" />
+                                    <td class="detail-label"></td>
+                                    <td class="detail-value" style="padding-top: 18px;">
+                                        <asp:Button ID="btnLater" runat="server" Height="36px" OnClick="btnDone2_Click" Text="Later" Width="150px" />
+                                        &nbsp;&nbsp;&nbsp;
+                                        <asp:Button ID="btnPayNow" runat="server" BackColor="#339933" Font-Bold="True" ForeColor="White" Height="36px" OnClick="btnPayNow_Click" Text="Pay Now" Width="165px" />
                                     </td>
                                 </tr>
                             </table>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;<br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <br />
-                            <br />
-                            &nbsp;&nbsp;
-                            <br />
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
                         </asp:Panel>
-                    </td>
-                    <td class="auto-style3"></td>
-                </tr>
-                <tr>
-                    <td class="auto-style6" style="border-style: inset; border-color: #006600; background-color: #006600">
-                        <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                        </td>
-                    <td class="auto-style7"></td>
-                    <td class="auto-style7">&nbsp;</td>
-                </tr>
-                <tr>
-                    <td class="auto-style1" style="border-style: inset; border-color: #006600; background-color: #006600">
-                        <asp:Menu ID="Menu3" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White">
-                            <Items>
-                                <asp:MenuItem Text="Back" NavigateUrl="~/MyOverview.aspx" Value="Back"></asp:MenuItem>
-                            </Items>
-                            <StaticHoverStyle BorderColor="#669999" />
-                        </asp:Menu>
-                    </td>
-                    <td class="auto-style8"></td>
-                    <td class="auto-style8"></td>
-                </tr>
-            </table>
-        </div>
+                    </div>
+                </td>
+            </tr>
+
+            <!-- Back Navigation Footer Row -->
+            <tr>
+                <td class="sidebar-footer">
+                    <asp:Menu ID="Menu3" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White" Width="100%">
+                        <Items>
+                            <asp:MenuItem Text="Back" NavigateUrl="~/MyOverview.aspx" Value="Back"></asp:MenuItem>
+                        </Items>
+                        <StaticHoverStyle BorderColor="#669999" />
+                    </asp:Menu>
+                </td>
+                <td></td>
+            </tr>
+        </table>
     </form>
 </body>
 </html>

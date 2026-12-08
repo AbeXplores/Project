@@ -4,164 +4,233 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title></title>
+    <title>Make New Booking</title>
     <style type="text/css">
-        #form1 {
-            height: 730px;
+        /* Make html, body, and form fill 100% viewport width and height */
+        html, body, form {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
 
-        .auto-style4 {
-            width: 195px;
-            height: 14px;
+        /* Main layout table set to 100% width and height */
+        .main-table {
+            width: 100% !important;
+            height: 100% !important;
+            border-collapse: collapse;
         }
-        .auto-style5 {
-            height: 14px;
-        text-align: left;
-    }
-        .auto-style1 {
-            width: 195px;
-            height: 3px;
+
+        .brand-cell {
+            width: 260px;
+            border-style: inset;
+            border-color: #006600;
+            background-color: #006600;
+            padding: 12px 15px;
+            vertical-align: middle;
         }
-        .auto-style9 {
-            height: 324px;
-            width: 573px;
+
+        .header-cell {
+            border-style: double;
+            background-color: #FFFFFF;
+            padding: 15px 25px;
+            vertical-align: middle;
         }
-        .auto-style12 {
-            height: 3px;
+
+        .sidebar-cell {
+            width: 260px;
+            border-style: inset;
+            border-color: #006600;
+            background-color: #006600;
+            padding: 15px;
+            vertical-align: top;
         }
-        .auto-style14 {
-            width: 195px;
-            height: 324px;
+
+        .sidebar-footer {
+            width: 260px;
+            border-style: inset;
+            border-color: #006600;
+            background-color: #006600;
+            padding: 12px 15px;
+            vertical-align: middle;
         }
-        .auto-style15 {
-            height: 324px;
-            width: 36px;
+
+        .form-column {
+            width: 45%;
+            vertical-align: top;
+            padding: 15px;
+        }
+
+        .grid-column {
+            width: 55%;
+            vertical-align: top;
+            padding: 15px;
+        }
+
+        /* Compact styling for neat, small inputs and dropdowns */
+        .compact-input {
+            width: 220px !important;
+            max-width: 100%;
+            height: 26px;
+            box-sizing: border-box;
+        }
+
+        .compact-dropdown {
+            width: 226px !important;
+            max-width: 100%;
+            height: 30px;
+            box-sizing: border-box;
+        }
+
+        .compact-number {
+            width: 90px !important;
+            max-width: 100%;
+            height: 26px;
+            box-sizing: border-box;
         }
     </style>
 </head>
-<body style="height: 728px">
+<body>
     <form id="form1" runat="server">
-            <table style="width: 100%; height: 361px;">
-                <tr>
-                    <td class="auto-style4" style="border-style: inset; border-color: #006600; background-color: #006600">&nbsp;<br />
-                        <asp:Label ID="lblZooInfo" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White" Text="ZooInfoSys"></asp:Label>
-                        &nbsp;&nbsp;&nbsp;
-                        <asp:Image ID="Image2" runat="server" ImageUrl="~/Images/Screenshot 2026-08-10 122157.png" />
-                        <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;
-                        <asp:Label ID="lblZooInfo0" runat="server" Font-Size="Small" ForeColor="#999999" Text="Operations"></asp:Label>
-                    </td>
-                    <td class="auto-style5" colspan="2" style="border-style: double">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                        <asp:Label ID="lblInfo" runat="server" Font-Bold="True" Font-Size="Large" Text="Make New Booking"></asp:Label>
-                        <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-                </tr>
-                <tr>
-                    <td class="auto-style14" style="border-style: inset; border-color: #006600; background-color: #006600">
-                        </td>
-                    <td class="auto-style9">
-                        <asp:Panel ID="Panel1" runat="server" Height="458px" Width="566px">
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;<asp:Label ID="lblEventID" runat="server" Text="Event ID:"></asp:Label>
-                            &nbsp;&nbsp;
-                            <asp:DropDownList ID="ddrlEventID" runat="server" AutoPostBack="True" Width="224px" style="text-align: center" OnSelectedIndexChanged="ddrlEventID_SelectedIndexChanged">
-                                <asp:ListItem Value="0">Select Event ID</asp:ListItem>
-                            </asp:DropDownList>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="ddrlEventID" ErrorMessage="Please select event id" Font-Size="Small" ForeColor="Red" InitialValue="0" ValidationGroup="btnBook"></asp:RequiredFieldValidator>
-                            &nbsp;<br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<asp:Label ID="lblArrivalDate" runat="server" Text="Arrival Date:"></asp:Label>
-                            &nbsp;&nbsp;
-                            <asp:TextBox ID="txtDate" runat="server" AutoPostBack="True" TextMode="Date" Width="220px" style="text-align: center" OnTextChanged="txtDate_TextChanged"></asp:TextBox>
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="txtDate" ErrorMessage="Please enter date" Font-Size="Small" ForeColor="Red" ValidationGroup="btnBook" Display="Dynamic"></asp:RequiredFieldValidator>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:Label ID="lblEventType" runat="server" Text="Event Type:"></asp:Label>
-                            &nbsp;&nbsp;
-                            <asp:TextBox ID="txtDisplayEventType" runat="server" AutoPostBack="True" ReadOnly="True" Width="230px" style="text-align: center"></asp:TextBox>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <br />
-                            &nbsp;&nbsp;
-                            <asp:Label ID="lblTickets" runat="server" Text="Number of Tickets:"></asp:Label>
-                            &nbsp;&nbsp;
-                            <asp:TextBox ID="txtNumberTickets" runat="server" AutoPostBack="True" Height="23px" Width="64px" TextMode="Number" OnTextChanged="txtNumberTickets_TextChanged">0</asp:TextBox>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;<asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="txtNumberTickets" ErrorMessage="Please number of tickets" Font-Size="Small" ForeColor="Red" ValidationGroup="btnBook" InitialValue="0"></asp:RequiredFieldValidator>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:Label ID="lblAmount" runat="server" Text="Payment Amount:"></asp:Label>
-&nbsp;
-                            <asp:TextBox ID="txtAmount0" runat="server" AutoPostBack="True" ReadOnly="True" Width="172px" style="text-align: center"></asp:TextBox>
-                            <br />
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:Label ID="lblPaymentMethod" runat="server" Text="Payment Method:"></asp:Label>
-                            &nbsp;
-                            <asp:DropDownList ID="ddrlMethod" runat="server" Width="246px" style="text-align: center" OnSelectedIndexChanged="ddrlMethod_SelectedIndexChanged">
-                                <asp:ListItem Value="0">select payment method</asp:ListItem>
-                                <asp:ListItem Value="1">Cash</asp:ListItem>
-                                <asp:ListItem Value="2">Debit Card</asp:ListItem>
-                                <asp:ListItem Value="3">Credit Card</asp:ListItem>
-                            </asp:DropDownList>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" ControlToValidate="ddrlMethod" ErrorMessage="Please payment method" Font-Size="Small" ForeColor="Red" ValidationGroup="btnBook" InitialValue="0"></asp:RequiredFieldValidator>
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:Button ID="btnCancelProgress" runat="server" OnClick="btnCancelProgress_Click" Text="Cancel" Width="98px" />
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <asp:Button ID="btnBook" runat="server" BackColor="#009933" BorderColor="#009933" BorderStyle="Groove" ForeColor="White" OnClick="btnBook_Click" Text="Book" ValidationGroup="btnBook" Width="126px" />
-                            &nbsp;&nbsp;
-                            <br />
-                            <br />
-                            <asp:Label ID="lblError" runat="server" ForeColor="Red"></asp:Label>
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                            <br />
-                            <br />
-                            &nbsp;&nbsp;&nbsp;&nbsp;
-                            <br />
-                            <br />
-                            <br />
-                            <br />
-                        </asp:Panel>
-                    </td>
-                    <td class="auto-style15">
-                        <asp:Panel ID="pnlEvents" runat="server" GroupingText="Available Events" Height="449px">
-                            <br />
-                            <asp:GridView ID="gdvDisplay" runat="server" Width="486px" OnSelectedIndexChanged="gdvDisplay_SelectedIndexChanged" AutoGenerateColumns="False">
-                         <Columns>
-                            <asp:BoundField DataField="Event_ID" HeaderText="Event ID" />
-                            <asp:BoundField DataField="Event_Name" HeaderText="Event Name" />
-                            <asp:BoundField DataField="Event_Price" HeaderText="Ticket Price" />
-                            <asp:BoundField DataField="Max_Visitors" HeaderText="Max Visitors" />
-                            <asp:BoundField DataField="Tickets_Available" HeaderText="No. Tickets Available" />
-                            <asp:BoundField DataField="Status" HeaderText="Status" />
-                        </Columns>
-                            </asp:GridView>
+        <table class="main-table">
+            <!-- Header Row -->
+            <tr>
+                <td class="brand-cell">
+                    <asp:Label ID="lblZooInfo" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White" Text="ZooInfoSys"></asp:Label>
+                    &nbsp;&nbsp;
+                    <asp:Image ID="Image2" runat="server" ImageUrl="~/Images/Screenshot 2026-08-10 122157.png" Style="max-height: 45px; width: auto; vertical-align: middle;" />
+                    <br />
+                    <asp:Label ID="lblZooInfo0" runat="server" Font-Size="Small" ForeColor="#CCCCCC" Text="Operations"></asp:Label>
+                </td>
+                <td class="header-cell" colspan="2">
+                    <asp:Label ID="lblInfo" runat="server" Font-Bold="True" Font-Size="28pt" Text="Make New Booking"></asp:Label>
+                </td>
+            </tr>
 
-                          
-                        </asp:Panel>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style1" style="border-style: inset; border-color: #006600; background-color: #006600">
-                        <asp:Menu ID="Menu3" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White">
-                            <Items>
-                                <asp:MenuItem Text="Back" NavigateUrl="~/Bookings.aspx" Value="Back"></asp:MenuItem>
-                            </Items>
-                            <StaticHoverStyle BorderColor="#669999" />
-                        </asp:Menu>
-                    </td>
-                    <td class="auto-style12" colspan="2">
-                        <br />
-                        <br />
-                        <br />
-                    </td>
-                </tr>
-            </table>
-        </form>
+            <!-- Main Content Row -->
+            <tr>
+                <!-- Left Sidebar -->
+                <td class="sidebar-cell">
+                    <asp:Menu ID="Menu3" runat="server" Font-Bold="True" Font-Size="Large" ForeColor="White" Width="100%">
+                        <Items>
+                            <asp:MenuItem Text="Back" NavigateUrl="~/Bookings.aspx" Value="Back"></asp:MenuItem>
+                        </Items>
+                        <StaticHoverStyle BorderColor="#669999" />
+                    </asp:Menu>
+                </td>
+
+                <!-- Booking Form Column -->
+                <td class="form-column" rowspan="2">
+                    <asp:Panel ID="Panel1" runat="server" GroupingText="Booking Details" Width="100%">
+                        <table style="width: 100%; border-spacing: 0 8px;">
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblEventID" runat="server" Text="Event ID:"></asp:Label>
+                                    <br />
+                                    <asp:DropDownList ID="ddrlEventID" runat="server" AutoPostBack="True" CssClass="compact-dropdown" OnSelectedIndexChanged="ddrlEventID_SelectedIndexChanged">
+                                        <asp:ListItem Value="0">Select Event ID</asp:ListItem>
+                                    </asp:DropDownList>
+                                    <br />
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="ddrlEventID" ErrorMessage="Please select event id" Font-Size="Small" ForeColor="Red" InitialValue="0" ValidationGroup="btnBook" Display="Dynamic"></asp:RequiredFieldValidator>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblArrivalDate" runat="server" Text="Arrival Date:"></asp:Label>
+                                    <br />
+                                    <asp:TextBox ID="txtDate" runat="server" AutoPostBack="True" TextMode="Date" CssClass="compact-input" OnTextChanged="txtDate_TextChanged"></asp:TextBox>
+                                    <br />
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="txtDate" ErrorMessage="Please enter date" Font-Size="Small" ForeColor="Red" ValidationGroup="btnBook" Display="Dynamic"></asp:RequiredFieldValidator>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblEventType" runat="server" Text="Event Type:"></asp:Label>
+                                    <br />
+                                    <asp:TextBox ID="txtDisplayEventType" runat="server" AutoPostBack="True" ReadOnly="True" CssClass="compact-input"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblTickets" runat="server" Text="Number of Tickets:"></asp:Label>
+                                    <br />
+                                    <asp:TextBox ID="txtNumberTickets" runat="server" AutoPostBack="True" TextMode="Number" CssClass="compact-number" OnTextChanged="txtNumberTickets_TextChanged">0</asp:TextBox>
+                                    <br />
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="txtNumberTickets" ErrorMessage="Please enter number of tickets" Font-Size="Small" ForeColor="Red" ValidationGroup="btnBook" InitialValue="0" Display="Dynamic"></asp:RequiredFieldValidator>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblAmount" runat="server" Text="Payment Amount:"></asp:Label>
+                                    <br />
+                                    <asp:TextBox ID="txtAmount0" runat="server" AutoPostBack="True" ReadOnly="True" CssClass="compact-input"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblPaymentMethod" runat="server" Text="Payment Method:"></asp:Label>
+                                    <br />
+                                    <asp:DropDownList ID="ddrlMethod" runat="server" CssClass="compact-dropdown" OnSelectedIndexChanged="ddrlMethod_SelectedIndexChanged">
+                                        <asp:ListItem Value="0">Select payment method</asp:ListItem>
+                                        <asp:ListItem Value="1">Cash</asp:ListItem>
+                                        <asp:ListItem Value="2">Debit Card</asp:ListItem>
+                                        <asp:ListItem Value="3">Credit Card</asp:ListItem>
+                                    </asp:DropDownList>
+                                    <br />
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" ControlToValidate="ddrlMethod" ErrorMessage="Please select payment method" Font-Size="Small" ForeColor="Red" ValidationGroup="btnBook" InitialValue="0" Display="Dynamic"></asp:RequiredFieldValidator>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding-top: 8px;">
+                                    <asp:Button ID="btnCancelProgress" runat="server" Height="34px" OnClick="btnCancelProgress_Click" Text="Cancel" Width="105px" CausesValidation="False" />
+                                    &nbsp;&nbsp;&nbsp;
+                                    <asp:Button ID="btnBook" runat="server" BackColor="#009933" BorderColor="#009933" BorderStyle="Groove" Font-Bold="True" ForeColor="White" Height="34px" OnClick="btnBook_Click" Text="Book" ValidationGroup="btnBook" Width="130px" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblError" runat="server" ForeColor="Red"></asp:Label>
+                                </td>
+                            </tr>
+                        </table>
+                    </asp:Panel>
+                </td>
+
+                <!-- Available Events Grid Column -->
+                <td class="grid-column" rowspan="2">
+                    <asp:Panel ID="pnlEvents" runat="server" GroupingText="Available Events" Height="480px" ScrollBars="Both" Width="100%">
+                        <asp:GridView ID="gdvDisplay" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None" OnSelectedIndexChanged="gdvDisplay_SelectedIndexChanged" AutoGenerateColumns="False">
+                            <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
+                            <EditRowStyle BackColor="#999999" />
+                            <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <HeaderStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" />
+                            <RowStyle BackColor="#F7F6F3" ForeColor="#333333" />
+                            <SelectedRowStyle BackColor="#E2DED6" Font-Bold="True" ForeColor="#333333" />
+                            <SortedAscendingCellStyle BackColor="#E9E7E2" />
+                            <SortedAscendingHeaderStyle BackColor="#506C8C" />
+                            <SortedDescendingCellStyle BackColor="#FFFDF8" />
+                            <SortedDescendingHeaderStyle BackColor="#6F8DAE" />
+                            <Columns>
+                                <asp:BoundField DataField="Event_ID" HeaderText="Event ID" />
+                                <asp:BoundField DataField="Event_Name" HeaderText="Event Name" />
+                                <asp:BoundField DataField="Event_Price" HeaderText="Ticket Price" />
+                                <asp:BoundField DataField="Max_Visitors" HeaderText="Max Visitors" />
+                                <asp:BoundField DataField="Tickets_Available" HeaderText="No. Tickets Available" />
+                                <asp:BoundField DataField="Status" HeaderText="Status" />
+                            </Columns>
+                        </asp:GridView>
+                    </asp:Panel>
+                </td>
+            </tr>
+
+            <!-- Back Navigation Footer Row -->
+            <tr>
+                <td class="sidebar-footer">
+                    &nbsp;</td>
+            </tr>
+        </table>
+    </form>
 </body>
 </html>

@@ -4,167 +4,131 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title></title>
+    <title>Booking Management Dashboard</title>
     <style type="text/css">
-        .auto-style1 {
-            width: 1368px;
+        /* Make html, body, and form fill 100% viewport width and height */
+        html, body, form {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-        .auto-style6 {
-            width: 331px;
+
+        /* Main layout table set to 100% width and height */
+        .main-table {
+            width: 100% !important;
+            height: 100% !important;
+            border-collapse: collapse;
         }
-        .auto-style18 {
-            height: 127px;
+
+        .logo-cell {
+            width: 280px;
+            background-color: #003300;
             text-align: center;
+            border-style: outset;
+            padding: 10px;
         }
-        .auto-style22 {
-            width: 331px;
-            height: 413px;
+
+        .header-cell {
+            border-style: outset;
+            background-color: #FFFFFF;
+            text-align: center;
+            padding: 15px;
         }
-        .auto-style23 {
-            text-align: justify;
-            height: 413px;
+
+        .sidebar-cell {
+            width: 280px;
+            background-color: #003300;
+            vertical-align: top;
+            border-style: outset;
         }
-        .auto-style26 {
-            width: 331px;
-            height: 102px;
+
+        .button-cell {
+            width: 33.33%;
+            text-align: center;
+            vertical-align: middle;
+            padding: 20px 10px;
+            height: 80px;
         }
-        .auto-style31 {
-            text-align: justify;
-            height: 102px;
-        }
-        .auto-style32 {
-            text-align: justify;
-            height: 102px;
-            width: 344px;
-        }
-        .auto-style33 {
-            text-align: justify;
-            height: 65px;
-            width: 307px;
-        }
-        .auto-style34 {
-            text-align: justify;
-            height: 65px;
-            width: 344px;
-        }
-        .auto-style39 {
-            text-align: justify;
-            height: 102px;
-            width: 307px;
+
+        .grid-section {
+            vertical-align: top;
+            padding: 15px;
         }
     </style>
 </head>
 <body>
     <form id="form1" runat="server">
-        <div>
-            <table class="auto-style1">
-                <tr>
-                    <td class="auto-style6">
-                        <asp:Image ID="Image1" runat="server" Height="211px" ImageUrl="~/Images/zims_zoo_logo.png" Width="331px" />
-                    </td>
-                    <td class="auto-style18" colspan="3" style="border-style: outset">&nbsp;<br />
-                        <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <asp:Label ID="lblHeader" runat="server" Font-Size="50px" Text="Booking Management Dashboard" Font-Bold="True"></asp:Label>
-                        <br />
-                        <br style="border-style: double" />
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                        <br />
-                        <br />
-                        </td>
-                </tr>
-                <tr>
-                    <td class="auto-style26" rowspan="5" style="background-color: #003300">
-                        <asp:Menu ID="Menu1" runat="server" BackColor="#003300" DynamicHorizontalOffset="13" Font-Bold="True" Font-Size="13pt" ForeColor="White" Height="700px" StaticSubMenuIndent="25px" Width="330px">
-                            <DynamicHoverStyle BackColor="#339933" />
-                            <Items>
-                                <asp:MenuItem Text="Maintain" Value="Maintain">
-                                    <asp:MenuItem NavigateUrl="~/MaintainTourists.aspx" Text="Maintain Tourists" Value="Maintain Tourists"></asp:MenuItem>
-                                    <asp:MenuItem NavigateUrl="~/ValidateUser.aspx" Text="Maintain Event Types" Value="Maintain Event Types"></asp:MenuItem>
-                                    <asp:MenuItem NavigateUrl="~/MaintainBookings.aspx" Text="Maintain Bookings" Value="Maintain Bookings"></asp:MenuItem>
-                                </asp:MenuItem>
-                                <asp:MenuItem NavigateUrl="~/ProcessPayments.aspx" Text="Process Payments" Value="Process Payments"></asp:MenuItem>
-                                <asp:MenuItem NavigateUrl="~/CheckInTourist.aspx" Text="Check-In" Value="Check-In"></asp:MenuItem>
-                                <asp:MenuItem NavigateUrl="~/Reports.aspx" Text="Reports" Value="Reports"></asp:MenuItem>
-                                <asp:MenuItem NavigateUrl="~/StaffMenu.aspx" Text="Staff Menu" Value="Staff Menu"></asp:MenuItem>
-                                <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Log Out" Value="Log Out"></asp:MenuItem>
-                            </Items>
-                            <StaticHoverStyle BackColor="#339933" />
-                            <StaticMenuStyle Height="40px" HorizontalPadding="10px" VerticalPadding="40px" />
-                            <StaticSelectedStyle BackColor="#66FF33" />
-                        </asp:Menu>
-                    </td>
-                    <td class="auto-style33">
-                        <br />
-                                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                                    <asp:Button ID="btnAddBooking" runat="server" Font-Bold="True" Height="54px" Text="Add New Booking" Width="217px" BackColor="#009933" ForeColor="White" OnClick="btnAddBooking_Click" BorderColor="#00FF99" BorderStyle="Groove" />
-                                <br />
-                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                                                
-                        </td>
-                    <td class="auto-style34">
-                                    <asp:Button ID="btnUpdBooking" runat="server" Font-Bold="True" Height="56px" Text="Update A Booking" Width="223px" BackColor="#999999" ForeColor="White" OnClick="btnUpdBooking_Click" BorderColor="#999999" BorderStyle="Groove" />
-                        
-                        </td>
-                    <td class="auto-style34">
-                                    <asp:Button ID="btnDelete" runat="server" Font-Bold="True" Height="55px" Text="Delete A Booking" Width="216px" BackColor="Red" ForeColor="White" OnClick="btnDelete_Click" BorderColor="Red" BorderStyle="Groove" />
-                        
-                        </td>
-                </tr>
-                <tr>
-                    <td class="auto-style39">
-                        <br />
-                        <br />
-                        
-                        </td>
-                    <td class="auto-style32">
-                        &nbsp;</td>
-                    <td class="auto-style32">
-                        &nbsp;</td>
-                </tr>
-                <tr>
-                    <td class="auto-style31" colspan="3">
-                        <asp:Panel ID="pnlBookings" runat="server" Font-Bold="True" GroupingText=" All Current Bookings" Height="310px" ScrollBars="Both">
-                            <asp:GridView ID="gvBookings" runat="server" Height="269px" Width="1017px" CellPadding="4" ForeColor="#333333" GridLines="None">
-                                <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
-                                <EditRowStyle BackColor="#999999" />
-                                <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
-                                <HeaderStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
-                                <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" />
-                                <RowStyle BackColor="#F7F6F3" ForeColor="#333333" />
-                                <SelectedRowStyle BackColor="#E2DED6" Font-Bold="True" ForeColor="#333333" />
-                                <SortedAscendingCellStyle BackColor="#E9E7E2" />
-                                <SortedAscendingHeaderStyle BackColor="#506C8C" />
-                                <SortedDescendingCellStyle BackColor="#FFFDF8" />
-                                <SortedDescendingHeaderStyle BackColor="#6F8DAE" />
-                            </asp:GridView>
-                        </asp:Panel>
-                        
-                        </td>
-                </tr>
-                <tr>
-                    <td class="auto-style39">
-                        &nbsp;</td>
-                    <td class="auto-style32">
-                        &nbsp;</td>
-                    <td class="auto-style32">
-                        &nbsp;</td>
-                </tr>
-                <tr>
-                    <td class="auto-style39">
-                        &nbsp;</td>
-                    <td class="auto-style32">
-                        &nbsp;</td>
-                    <td class="auto-style32">
-                        &nbsp;</td>
-                </tr>
-                <tr>
-                    <td class="auto-style22">
-                        &nbsp;</td>
-                    <td class="auto-style23" colspan="3">
-                        &nbsp;</td>
-                </tr>
-                </table>
-        </div>
+        <table class="main-table">
+            <!-- Header Row -->
+            <tr>
+                <td class="logo-cell">
+                    <!-- Large, well-fitted logo -->
+                    <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/zims_zoo_logo.png" Width="95%" Style="max-width: 265px; height: auto; display: block; margin: 0 auto;" />
+                </td>
+                <td class="header-cell" colspan="3">
+                    <asp:Label ID="lblHeader" runat="server" Font-Size="32pt" Text="Booking Management Dashboard" Font-Bold="True"></asp:Label>
+                </td>
+            </tr>
+
+            <!-- Action Buttons Row -->
+            <tr>
+                <!-- Left Navigation Sidebar -->
+                <td class="sidebar-cell" rowspan="2">
+                    <asp:Menu ID="Menu1" runat="server" BackColor="#003300" DynamicHorizontalOffset="13" Font-Bold="True" Font-Size="13pt" ForeColor="#999999" Height="100%" StaticSubMenuIndent="25px" Width="100%">
+                        <DynamicHoverStyle BackColor="#339933" />
+                        <Items>
+                            <asp:MenuItem Text="Maintain" Value="Maintain">
+                                <asp:MenuItem NavigateUrl="~/MaintainBookings.aspx" Text="Maintain Bookings" Value="Maintain Bookings"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/ValidateUser.aspx" Text="Maintain Event Types" Value="Maintain Event Types"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/MaintainTourists.aspx" Text="Maintain Tourists" Value="Maintain Tourists"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/ProcessPayments.aspx" Text="Process Payments" Value="Process Payments"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/CheckInTourist.aspx" Text="Check-In" Value="Check-In"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Reports.aspx" Text="Reports" Value="Reports"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/StaffMenu.aspx" Text="Staff Menu" Value="Staff Menu"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Log Out" Value="Log Out"></asp:MenuItem>
+                        </Items>
+                        <StaticHoverStyle BackColor="#339933" />
+                        <StaticMenuStyle Height="40px" HorizontalPadding="10px" VerticalPadding="40px" />
+                        <StaticSelectedStyle BackColor="#66FF33" />
+                    </asp:Menu>
+                </td>
+
+                <!-- Action Buttons -->
+                <td class="button-cell">
+                    <asp:Button ID="btnAddBooking" runat="server" Font-Bold="True" Height="50px" Text="Add New Booking" Width="210px" BackColor="#009933" ForeColor="White" OnClick="btnAddBooking_Click" BorderColor="#00FF99" BorderStyle="Groove" />
+                </td>
+                <td class="button-cell">
+                    <asp:Button ID="btnUpdBooking" runat="server" Font-Bold="True" Height="50px" Text="Update A Booking" Width="210px" BackColor="#999999" ForeColor="White" OnClick="btnUpdBooking_Click" BorderColor="#999999" BorderStyle="Groove" />
+                </td>
+                <td class="button-cell">
+                    <asp:Button ID="btnDelete" runat="server" Font-Bold="True" Height="50px" Text="Delete A Booking" Width="210px" BackColor="Red" ForeColor="White" OnClick="btnDelete_Click" BorderColor="Red" BorderStyle="Groove" />
+                </td>
+            </tr>
+
+            <!-- Bottom Row: All Current Bookings GridView -->
+            <tr>
+                <td class="grid-section" colspan="3">
+                    <asp:Panel ID="pnlBookings" runat="server" Font-Bold="True" GroupingText="All Current Bookings" Height="420px" ScrollBars="Both" Width="100%">
+                        <asp:GridView ID="gvBookings" runat="server" Width="100%" CellPadding="4" ForeColor="#333333" GridLines="None">
+                            <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
+                            <EditRowStyle BackColor="#999999" />
+                            <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <HeaderStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" />
+                            <RowStyle BackColor="#F7F6F3" ForeColor="#333333" />
+                            <SelectedRowStyle BackColor="#E2DED6" Font-Bold="True" ForeColor="#333333" />
+                            <SortedAscendingCellStyle BackColor="#E9E7E2" />
+                            <SortedAscendingHeaderStyle BackColor="#506C8C" />
+                            <SortedDescendingCellStyle BackColor="#FFFDF8" />
+                            <SortedDescendingHeaderStyle BackColor="#6F8DAE" />
+                        </asp:GridView>
+                    </asp:Panel>
+                </td>
+            </tr>
+        </table>
     </form>
 </body>
 </html>

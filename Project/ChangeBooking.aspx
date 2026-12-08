@@ -4,176 +4,232 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title></title>
+    <title>Update Tourist Bookings</title>
     <style type="text/css">
+        /* Make html, body, and form fill 100% viewport width and height */
+        html, body, form {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-        .auto-style7 {
-            width: 328px;
+        /* Main layout table set to 100% width and height */
+        .main-table {
+            width: 100% !important;
+            height: 100% !important;
+            border-collapse: collapse;
         }
-        .auto-style8 {
-            width: 809px;
+
+        .logo-cell {
+            width: 280px;
+            background-color: #003300;
+            text-align: center;
+            border-style: outset;
+            padding: 10px;
         }
-        .auto-style9 {
-            width: 809px;
-            height: 50px;
+
+        .header-cell {
+            border-style: outset;
+            background-color: #FFFFFF;
+            text-align: center;
+            padding: 15px;
         }
-        .auto-style10 {
-            width: 328px;
-            height: 167px;
+
+        .sidebar-cell {
+            width: 280px;
+            background-color: #003300;
+            vertical-align: top;
+            border-style: outset;
         }
-        .auto-style11 {
-            height: 167px;
+
+        .form-column {
+            width: 40%;
+            vertical-align: top;
+            padding: 15px;
         }
-        .auto-style12 {
-            width: 809px;
+
+        .grid-column {
+            width: 60%;
+            vertical-align: top;
+            padding: 15px;
+        }
+
+        /* Compact styling for neat, small text fields and dropdowns */
+        .compact-input {
+            width: 210px !important;
+            max-width: 100%;
+            height: 25px;
+        }
+
+        .compact-dropdown {
+            width: 216px !important;
+            max-width: 100%;
             height: 30px;
         }
     </style>
 </head>
 <body>
     <form id="form1" runat="server">
-            <table style="width:100%;">
-                <tr>
-                    <td class="auto-style10">
-                        <asp:Image ID="Image1" runat="server" Height="174px" ImageUrl="~/Images/zims_zoo_logo.png" Width="331px" />
-                        </td>
-                    <td colspan="2" class="auto-style11" style="border-style: outset">
-                        <asp:Label ID="lblInfo" runat="server" Font-Bold="True" Font-Size="X-Large" Text="Update Tourist Bookings"></asp:Label>
-                        </td>
-                </tr>
-                <tr>
-                    <td class="auto-style7" rowspan="13">
-                        <asp:Menu ID="Menu1" runat="server" BackColor="#003300" DynamicHorizontalOffset="13" Font-Bold="True" Font-Size="13pt" ForeColor="White" Height="700px" StaticSubMenuIndent="25px" Width="330px">
-                            <DynamicHoverStyle BackColor="#339933" />
-                            <Items>
-                                <asp:MenuItem Text="Back" Value="Back" NavigateUrl="~/MaintainBookings.aspx">
-                                </asp:MenuItem>
-                            </Items>
-                            <StaticHoverStyle BackColor="#339933" />
-                            <StaticMenuStyle Height="40px" HorizontalPadding="10px" VerticalPadding="40px" />
-                            <StaticSelectedStyle BackColor="#66FF33" />
-                        </asp:Menu>
-                    </td>
-                    <td class="auto-style8">
-                        <asp:Label ID="lblTouristID" runat="server" Text="Tourist ID"></asp:Label>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="txtTouristID" ErrorMessage="*" ForeColor="Red" ValidationGroup="TouristID"></asp:RequiredFieldValidator>
-                        <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
-                        <br />
-                        <asp:TextBox ID="txtTouristID" runat="server" Height="27px" TextMode="Number"></asp:TextBox>
-                    </td>
-                    <td rowspan="7">
-                        <asp:Panel ID="pnlBookings" runat="server" GroupingText="All Bookigs" Height="265px" ScrollBars="Both">
-                            <asp:GridView ID="gvTouristBookings" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="643px">
-                                <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
-                                <EditRowStyle BackColor="#999999" />
-                                <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
-                                <HeaderStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
-                                <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" />
-                                <RowStyle BackColor="#F7F6F3" ForeColor="#333333" />
-                                <SelectedRowStyle BackColor="#E2DED6" Font-Bold="True" ForeColor="#333333" />
-                                <SortedAscendingCellStyle BackColor="#E9E7E2" />
-                                <SortedAscendingHeaderStyle BackColor="#506C8C" />
-                                <SortedDescendingCellStyle BackColor="#FFFDF8" />
-                                <SortedDescendingHeaderStyle BackColor="#6F8DAE" />
-                            </asp:GridView>
-                        </asp:Panel>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Button ID="btnLoadBookings" runat="server" Height="29px" OnClick="btnLoadBookings_Click" Text="Load Bookings" ValidationGroup="TouristID" Width="131px" />
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Label ID="lblBookingID" runat="server" Text="Booking ID"></asp:Label>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="ddlBookingID" ErrorMessage="*" ForeColor="Red"></asp:RequiredFieldValidator>
-                        <br />
-                        <asp:DropDownList ID="ddlBookingID" runat="server" AutoPostBack="True" Height="35px" OnSelectedIndexChanged="ddlBookingID_SelectedIndexChanged" Width="159px">
-                        </asp:DropDownList>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Label ID="lblEventID" runat="server" Text="Event ID"></asp:Label>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="ddlEventID" ErrorMessage="*" ForeColor="Red"></asp:RequiredFieldValidator>
-                        <br />
-                        <asp:DropDownList ID="ddlEventID" runat="server" Height="30px" Width="145px">
-                            <asp:ListItem Value="0">Select Event ID</asp:ListItem>
-                        </asp:DropDownList>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Label ID="lblDate" runat="server" Text="Arrive Date"></asp:Label>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" ControlToValidate="txtDate" ErrorMessage="*" ForeColor="Red"></asp:RequiredFieldValidator>
-                        <br />
-                        <asp:TextBox ID="txtDate" runat="server" Height="27px" TextMode="Date"></asp:TextBox>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Label ID="Label1" runat="server" Text="Number of Tickets"></asp:Label>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator5" runat="server" ControlToValidate="txtNumTickets" ErrorMessage="*" ForeColor="Red"></asp:RequiredFieldValidator>
-                        <br />
-                        <asp:TextBox ID="txtNumTickets" runat="server" AutoPostBack="True" Height="27px" OnTextChanged="txtNumTickets_TextChanged" TextMode="Number"></asp:TextBox>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style12">
-                        <asp:Label ID="lblPaymentMethod" runat="server" Text="Payment Method"></asp:Label>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator6" runat="server" ControlToValidate="ddlPaymentMethod" ErrorMessage="*" ForeColor="Red"></asp:RequiredFieldValidator>
-                        <br />
-                        <asp:DropDownList ID="ddlPaymentMethod" runat="server" Height="30px" Width="186px">
-                            <asp:ListItem Value="0">Select Payment Method</asp:ListItem>
-                            <asp:ListItem Value="1">Cash</asp:ListItem>
-                            <asp:ListItem Value="2">Debit Card</asp:ListItem>
-                            <asp:ListItem Value="3">Credit Card</asp:ListItem>
-                        </asp:DropDownList>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">Payment Amount<br />
-                        <asp:TextBox ID="txtPaymentAmount" runat="server" AutoPostBack="True" Height="27px" OnTextChanged="txtPaymentAmount_TextChanged" ReadOnly="True"></asp:TextBox>
-                    </td>
-                    <td rowspan="6">
-                        <asp:Panel ID="pnlEvents" runat="server" GroupingText="All Events" Height="238px" ScrollBars="Both">
-                            <asp:GridView ID="gvEvents" runat="server" Width="679px">
-                            </asp:GridView>
-                        </asp:Panel>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style9">
-                        <asp:CheckBox ID="cbxPayment" runat="server" Text="Made Payment" />
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style9">
-                        <asp:Button ID="btnUpdate" runat="server" BackColor="#00CC00" OnClick="btnUpdate_Click" Text="Update" Width="89px" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Button ID="btnCancel" runat="server" OnClick="btnCancel_Click" Text="Cancel" Width="89px" CausesValidation="False" />
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">
-                        <asp:Label ID="lblOutput" runat="server"></asp:Label>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="auto-style8">&nbsp;</td>
-                </tr>
-                <tr>
-                    <td class="auto-style7">&nbsp;</td>
-                    <td class="auto-style8">&nbsp;</td>
-                    <td>&nbsp;</td>
-                </tr>
-            </table>
-        <div>
-        </div>
+        <table class="main-table">
+            <!-- Header Row -->
+            <tr>
+                <td class="logo-cell">
+                    <!-- Large, well-fitted logo -->
+                    <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/zims_zoo_logo.png" Width="95%" Style="max-width: 265px; height: auto; display: block; margin: 0 auto;" />
+                </td>
+                <td colspan="2" class="header-cell">
+                    <asp:Label ID="lblInfo" runat="server" Font-Bold="True" Font-Size="30pt" Text="Update Tourist Bookings"></asp:Label>
+                </td>
+            </tr>
+
+            <!-- Main Content Row -->
+            <tr>
+                <!-- Left Navigation Sidebar -->
+                <td class="sidebar-cell">
+                    <asp:Menu ID="Menu1" runat="server" BackColor="#003300" DynamicHorizontalOffset="13" Font-Bold="True" Font-Size="13pt" ForeColor="White" Height="100%" StaticSubMenuIndent="25px" Width="100%">
+                        <DynamicHoverStyle BackColor="#339933" />
+                        <Items>
+                            <asp:MenuItem Text="Back" Value="Back" NavigateUrl="~/MaintainBookings.aspx">
+                            </asp:MenuItem>
+                        </Items>
+                        <StaticHoverStyle BackColor="#339933" />
+                        <StaticMenuStyle Height="40px" HorizontalPadding="10px" VerticalPadding="40px" />
+                        <StaticSelectedStyle BackColor="#66FF33" />
+                    </asp:Menu>
+                </td>
+
+                <!-- Left Form Column -->
+                <td class="form-column">
+                    <asp:Panel ID="pnlUpdateForm" runat="server" GroupingText="Booking Details" Width="100%">
+                        <table style="width: 100%; border-spacing: 0 6px;">
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblTouristID" runat="server" Text="Tourist ID"></asp:Label>
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="txtTouristID" ErrorMessage="*" ForeColor="Red" ValidationGroup="TouristID" Display="Dynamic"></asp:RequiredFieldValidator>
+                                    <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
+                                    <br />
+                                    <asp:TextBox ID="txtTouristID" runat="server" TextMode="Number" CssClass="compact-input"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding-bottom: 6px;">
+                                    <asp:Button ID="btnLoadBookings" runat="server" Height="29px" OnClick="btnLoadBookings_Click" Text="Load Bookings" ValidationGroup="TouristID" Width="135px" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblBookingID" runat="server" Text="Booking ID"></asp:Label>
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="ddlBookingID" ErrorMessage="*" ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
+                                    <br />
+                                    <asp:DropDownList ID="ddlBookingID" runat="server" AutoPostBack="True" OnSelectedIndexChanged="ddlBookingID_SelectedIndexChanged" CssClass="compact-dropdown">
+                                    </asp:DropDownList>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblEventID" runat="server" Text="Event ID"></asp:Label>
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="ddlEventID" ErrorMessage="*" ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
+                                    <br />
+                                    <asp:DropDownList ID="ddlEventID" runat="server" CssClass="compact-dropdown">
+                                        <asp:ListItem Value="0">Select Event ID</asp:ListItem>
+                                    </asp:DropDownList>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblDate" runat="server" Text="Arrive Date"></asp:Label>
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" ControlToValidate="txtDate" ErrorMessage="*" ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
+                                    <br />
+                                    <asp:TextBox ID="txtDate" runat="server" TextMode="Date" CssClass="compact-input"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="Label1" runat="server" Text="Number of Tickets"></asp:Label>
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator5" runat="server" ControlToValidate="txtNumTickets" ErrorMessage="*" ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
+                                    <br />
+                                    <asp:TextBox ID="txtNumTickets" runat="server" AutoPostBack="True" OnTextChanged="txtNumTickets_TextChanged" TextMode="Number" CssClass="compact-input"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblPaymentMethod" runat="server" Text="Payment Method"></asp:Label>
+                                    <asp:RequiredFieldValidator ID="RequiredFieldValidator6" runat="server" ControlToValidate="ddlPaymentMethod" ErrorMessage="*" ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
+                                    <br />
+                                    <asp:DropDownList ID="ddlPaymentMethod" runat="server" CssClass="compact-dropdown">
+                                        <asp:ListItem Value="0">Select Payment Method</asp:ListItem>
+                                        <asp:ListItem Value="1">Cash</asp:ListItem>
+                                        <asp:ListItem Value="2">Debit Card</asp:ListItem>
+                                        <asp:ListItem Value="3">Credit Card</asp:ListItem>
+                                    </asp:DropDownList>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblPaymentAmt" runat="server" Text="Payment Amount"></asp:Label>
+                                    <br />
+                                    <asp:TextBox ID="txtPaymentAmount" runat="server" AutoPostBack="True" OnTextChanged="txtPaymentAmount_TextChanged" ReadOnly="True" CssClass="compact-input"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding-top: 6px;">
+                                    <asp:CheckBox ID="cbxPayment" runat="server" Text="Made Payment" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding-top: 10px;">
+                                    <asp:Button ID="btnUpdate" runat="server" BackColor="#00CC00" Font-Bold="True" ForeColor="White" Height="32px" OnClick="btnUpdate_Click" Text="Update" Width="105px" />
+                                    &nbsp;&nbsp;
+                                    <asp:Button ID="btnCancel" runat="server" Height="32px" OnClick="btnCancel_Click" Text="Cancel" Width="105px" CausesValidation="False" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblOutput" runat="server" ForeColor="Green"></asp:Label>
+                                </td>
+                            </tr>
+                        </table>
+                    </asp:Panel>
+                </td>
+
+                <!-- Right GridViews Column -->
+                <td class="grid-column">
+                    <asp:Panel ID="pnlBookings" runat="server" GroupingText="All Bookings" Height="280px" ScrollBars="Both" Width="100%">
+                        <asp:GridView ID="gvTouristBookings" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%">
+                            <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
+                            <EditRowStyle BackColor="#999999" />
+                            <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <HeaderStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" />
+                            <RowStyle BackColor="#F7F6F3" ForeColor="#333333" />
+                            <SelectedRowStyle BackColor="#E2DED6" Font-Bold="True" ForeColor="#333333" />
+                            <SortedAscendingCellStyle BackColor="#E9E7E2" />
+                            <SortedAscendingHeaderStyle BackColor="#506C8C" />
+                            <SortedDescendingCellStyle BackColor="#FFFDF8" />
+                            <SortedDescendingHeaderStyle BackColor="#6F8DAE" />
+                        </asp:GridView>
+                    </asp:Panel>
+                    <br />
+                    <asp:Panel ID="pnlEvents" runat="server" GroupingText="All Events" Height="280px" ScrollBars="Both" Width="100%">
+                        <asp:GridView ID="gvEvents" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None" Width="100%">
+                            <AlternatingRowStyle BackColor="White" ForeColor="#284775" />
+                            <EditRowStyle BackColor="#999999" />
+                            <FooterStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <HeaderStyle BackColor="#5D7B9D" Font-Bold="True" ForeColor="White" />
+                            <PagerStyle BackColor="#284775" ForeColor="White" HorizontalAlign="Center" />
+                            <RowStyle BackColor="#F7F6F3" ForeColor="#333333" />
+                            <SelectedRowStyle BackColor="#E2DED6" Font-Bold="True" ForeColor="#333333" />
+                            <SortedAscendingCellStyle BackColor="#E9E7E2" />
+                            <SortedAscendingHeaderStyle BackColor="#506C8C" />
+                            <SortedDescendingCellStyle BackColor="#FFFDF8" />
+                            <SortedDescendingHeaderStyle BackColor="#6F8DAE" />
+                        </asp:GridView>
+                    </asp:Panel>
+                </td>
+            </tr>
+        </table>
     </form>
 </body>
 </html>
