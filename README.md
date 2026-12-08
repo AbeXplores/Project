@@ -1,3 +1,15 @@
+## About This Fork
+
+This repository is a personal fork of the original group project, updated to support cloud deployment and an improved user interface.
+
+### Key Updates in This Version
+* **UI & Form Redesign:** Modernized the web forms and cleaned up the frontend code for better usability and layout consistency while keeping all original content and core logic intact.
+* **Cloud Database Integration:** Migrated the data layer to **Microsoft Azure SQL Database** and updated the database connection strings across all web forms.
+* **Live Deployment:** Configured and hosted the full-stack application on **Microsoft Azure App Service**.
+
+## Live Demo link below:
+https://zooinformationsystem-bae0crencwcwg5ew.spaincentral-01.azurewebsites.net
+
 # Project
 The Implementation stage of system analysis and design project. 
 
